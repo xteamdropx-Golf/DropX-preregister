@@ -1,0 +1,153 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="1894.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Thonburi}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+    span.s1 {font: 12.0px Thonburi}
+    span.s2 {font: 12.0px Helvetica}
+    span.s3 {font: 12.0px 'Apple Color Emoji'}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="th"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;<span class="s1">ลงทะเบียนสำเร็จ</span> | DropX&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span>/* </span>กำหนดตัวแปรสีหลัก<span class="s2"> */</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--dropx-blue: #264BD9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--dropx-yellow: #FFEA00;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--text-dark: #333;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span>/* </span>การตั้งค่าพื้นฐาน<span class="s2"> */</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Arial', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--dropx-blue); /* <span class="s1">ใช้สีน้ำเงินเป็นพื้นหลัง</span> */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100vh;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span>/* </span>กล่องข้อความขอบคุณ<span class="s2"> */</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.thankyou-box {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 50px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 600px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 8px solid var(--dropx-yellow); /* <span class="s1">แถบสีเหลืองเน้น</span> */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* <span class="s1">ไอคอน</span>/<span class="s1">อิโมจิ</span> */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.icon {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 4em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--dropx-yellow);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* <span class="s1">หัวข้อหลัก</span> */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.main-message {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--dropx-blue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2.5em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 800;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* <span class="s1">ข้อความเสริม</span> */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.sub-message {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>line-height: 1.6;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span>/* </span>รายการขั้นตอนต่อไป<span class="s2"> */</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.next-steps {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 30px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f0f2ff; /* <span class="s1">สีฟ้าอ่อน</span> */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 5px solid var(--dropx-blue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.next-steps h3 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--dropx-blue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.next-steps ul {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>list-style: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 10px 0 0 0;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.next-steps ul li {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">        </span>/* </span>ปุ่มกลับหน้าหลัก<span class="s2">/</span>ติดตาม<span class="s2"> */</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.home-button {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--dropx-yellow);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--dropx-blue);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 12px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1em;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-decoration: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: background-color 0.3s, transform 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.home-button:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #ffe53c;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-2px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="thankyou-box"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="icon"&gt;<span class="s3">✨</span>&lt;/div&gt;</p>
+<p class="p3"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="main-message"&gt;<span class="s1">ขอบคุณสำหรับการลงทะเบียนล่วงหน้า</span>!&lt;/h1&gt;</p>
+<p class="p3"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="sub-message"&gt;</p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">            </span></span>คุณได้เข้าร่วมเป็นส่วนหนึ่งของชุมชน<span class="s2"> DropX </span>เรียบร้อยแล้ว<span class="s2"> </span>เราตื่นเต้นที่จะเชื่อมต่อคุณเข้ากับโลกของการซื้อของและการเดินทาง<span class="s2">!</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="next-steps"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;<span class="s1">สิ่งที่ต้องทำต่อไป</span>:&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;ul&gt;</p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">                </span>&lt;li&gt;</span><span class="s3">🔹</span><span class="s2"> **</span>ตรวจสอบอีเมลของคุณ<span class="s2">:** </span>เราได้ส่งอีเมลยืนยันการลงทะเบียน<span class="s2"> </span>พร้อมรายละเอียดสิทธิพิเศษที่คุณจะได้รับ<span class="s2">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">                </span>&lt;li&gt;</span><span class="s3">🔹</span><span class="s2"> **</span>ติดตามเรา<span class="s2">:** </span>เตรียมรับข่าวสารล่าสุดเกี่ยวกับการเปิดตัวแพลตฟอร์มผ่านอีเมล<span class="s2">&lt;/li&gt;</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">                </span>&lt;li&gt;</span><span class="s3">🔹</span><span class="s2"> **</span>เตรียมตัว<span class="s2">:** </span>เตรียมรายชื่อสินค้าที่คุณอยากฝากหิ้ว<span class="s2"> </span>หรือเตรียมพร้อมสำหรับการเดินทางทำเงิน<span class="s2">!&lt;/li&gt;</span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p3"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="/" class="home-button"&gt;<span class="s1">เยี่ยมชมเว็บไซต์หลัก</span> DropX (<span class="s1">เร็วๆ</span> <span class="s1">นี้</span>)&lt;/a&gt;</p>
+<p class="p3"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p3"><br></p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
